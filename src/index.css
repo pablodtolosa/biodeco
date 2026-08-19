@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Manrope', sans-serif;
+    background-color: #f9f9ff;
+    color: #151c27;
+    overscroll-behavior: none;
+  }
+
+  h1, h2, h3, .font-serif-custom {
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+}
+
+/* Custom Utilities */
+.font-serif-custom {
+  font-family: 'Source Serif 4', Georgia, serif;
+}
+
+.font-sans-custom {
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Hide scrollbars for slick slider or tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

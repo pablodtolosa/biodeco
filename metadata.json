@@ -1,0 +1,6 @@
+{
+  "name": "Patricia Kowalczuk - Biodecodificación",
+  "description": "Sitio web oficial y plataforma académica de Biodecodificación y Nueva Medicina Germánica - Patricia Kowalczuk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
